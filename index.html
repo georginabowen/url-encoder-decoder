@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>URL Encoder Decoder</title>
+<style>
+body{font-family:Arial;background:#f0fdf4;padding:25px}
+main{max-width:550px;margin:auto;background:white;padding:25px;border-radius:12px}
+textarea,button{width:100%;padding:12px;margin:9px 0;box-sizing:border-box}
+textarea{height:130px}
+button{background:#15803d;color:white;border:0;cursor:pointer}
+</style>
+</head>
+<body>
+<main>
+<h1>URL Encoder & Decoder</h1>
+<textarea id="input" placeholder="Enter text or URL"></textarea>
+<button id="encode">Encode URL</button>
+<button id="decode">Decode URL</button>
+<textarea id="output" readonly placeholder="Result will appear here"></textarea>
+<button id="copy">Copy Result</button>
+<p id="message"></p>
+</main>
+<script>
+const input=document.getElementById("input");
+const output=document.getElementById("output");
+const message=document.getElementById("message");
+
+document.getElementById("encode").onclick=()=>{
+output.value=encodeURIComponent(input.value);
+message.textContent="Text encoded successfully.";
+};
+document.getElementById("decode").onclick=()=>{
+try{
+output.value=decodeURIComponent(input.value);
+message.textContent="Text decoded successfully.";
+}catch(e){
+output.value="";
+message.textContent="Invalid encoded text.";
+}
+};
+document.getElementById("copy").onclick=async()=>{
+try{
+await navigator.clipboard.writeText(output.value);
+message.textContent="Result copied.";
+}catch(e){
+message.textContent="Clipboard unavailable.";
+}
+};
+</script>
+</main>
+</body>
+</html>
