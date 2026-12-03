@@ -10,3 +10,5 @@ A simple tool for encoding and decoding URLs.
 
 ## Purpose
 To simplify URL text conversion.
+## Usage
+Enter URL text and choose whether to encode or decode it.
