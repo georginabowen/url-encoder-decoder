@@ -14,3 +14,5 @@ To simplify URL text conversion.
 Enter URL text and choose whether to encode or decode it.
 ## Example
 Encode "hello world" as "hello%20world".
+## Project Goals
+Make URL encoding and decoding more convenient.
