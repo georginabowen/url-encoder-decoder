@@ -16,3 +16,6 @@ Enter URL text and choose whether to encode or decode it.
 Encode "hello world" as "hello%20world".
 ## Project Goals
 Make URL encoding and decoding more convenient.
+## Key Benefits
+- Easy URL conversion
+- Convenient text processing
