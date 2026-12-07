@@ -19,3 +19,5 @@ Make URL encoding and decoding more convenient.
 ## Key Benefits
 - Easy URL conversion
 - Convenient text processing
+## Future Improvements
+- Improve invalid input handling.
