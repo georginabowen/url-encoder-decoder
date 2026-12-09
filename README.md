@@ -21,3 +21,5 @@ Make URL encoding and decoding more convenient.
 - Convenient text processing
 ## Future Improvements
 - Improve invalid input handling.
+## Usage Tips
+Check encoded URLs before sharing them.
