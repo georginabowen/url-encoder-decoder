@@ -23,3 +23,5 @@ Make URL encoding and decoding more convenient.
 - Improve invalid input handling.
 ## Usage Tips
 Check encoded URLs before sharing them.
+## Testing Checklist
+- [ ] Verify encoding and decoding of special characters.
